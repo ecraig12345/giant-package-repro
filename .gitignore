@@ -1,0 +1,8 @@
+.vscode
+.npmrc
+.yarn/*
+!.yarn/releases
+node_modules
+/repro
+/deps
+*.tgz
